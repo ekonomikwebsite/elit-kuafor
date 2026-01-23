@@ -5,7 +5,7 @@ export const About: React.FC = () => {
   const [imgLoaded, setImgLoaded] = useState(false);
   
   // Local image shipped from public/img.
-  const aboutImage = "img/about.jpg";
+  const aboutImage = "img/about.png";
 
   useEffect(() => {
     const img = new Image();
